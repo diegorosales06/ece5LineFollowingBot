@@ -44,7 +44,7 @@
                                 //     0 = Bluetooth is not compiled in at all
 #define TELEMETRY_PERIOD_MS 50 // send one line every 50 ms (20 lines/sec). The PID loop itself still runs at full speed.
 #define BLE_DEVICE_NAME     "ECE5-Robot" // name you'll see when connecting; change it so teams don't collide
-#define NOMINALSPEED        50 // This is the base speed for both motors, can also be increased by using potentiometers
+#define NOMINALSPEED        150 // This is the base speed for both motors, can also be increased by using potentiometers
 
 #if BLE_TELEMETRY
 #include "BleTelemetry.h"      // Wireless debug output (uses the ESP32 core's built-in BLE library, nothing to install)
